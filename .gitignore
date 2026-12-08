@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+
+# IntelliJ
+.idea/
+out/
+*.iml
+
+# Eclipse
+bin/
+.classpath
+.project
+.settings/
+
+# Compiled classes
+*.class
+
+# macOS
+.DS_Store
+
+# Keep the Gradle wrapper (in case a global gitignore excludes *.jar)
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties

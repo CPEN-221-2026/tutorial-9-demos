@@ -1,0 +1,18 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'cpen221.tutorials'
+version = '1.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+// Run a demo with: ./gradlew run -Pdemo=flag.FlagDemo
+application {
+    mainClass = providers.gradleProperty('demo').orElse('race.RaceDemo')
+}
